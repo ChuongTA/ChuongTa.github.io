@@ -1,0 +1,199 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign a = site.author %}
+
+<main class="home">
+
+  <!-- ============ HERO ============ -->
+  <header id="top" class="home__container home-hero">
+    <div class="home-hero__row">
+      <div class="home-hero__intro">
+        <div class="home-hero__eyebrow">
+          <img class="home-hero__uni-logo" src="{{ base_path }}/images/mdu-logo.png?v=1" alt="" aria-hidden="true">
+          <a class="home-hero__uni" href="https://www.mdu.se/en" target="_blank" rel="noopener noreferrer"><span>Mälardalen University</span></a>
+        </div>
+        <h1 class="home-hero__name">Chuong<br>Dang Ta</h1>
+        <p class="home-hero__role">PhD in AI in Energy Systems</p>
+        <div class="home-hero__mail">
+          <a href="mailto:{{ a.email }}" id="home-email">{{ a.email }}</a>
+          <button type="button" class="home-copy" id="home-copy" aria-label="Copy email address" title="Copy email">
+            <i class="fas fa-copy" aria-hidden="true"></i>
+            <span class="home-copy__tip" role="status" aria-live="polite">Copied!</span>
+          </button>
+        </div>
+        <div class="home-hero__meta">
+          <span><i class="fas fa-location-dot" aria-hidden="true"></i> Västerås, Sweden</span>
+          <span><i class="fas fa-clock" aria-hidden="true"></i> <span id="home-clock">--:--</span></span>
+        </div>
+
+        <ul class="home-links" aria-label="Academic and professional profiles">
+          <li><a href="https://github.com/{{ a.github }}" target="_blank" rel="noopener noreferrer" title="GitHub" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/{{ a.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
+          <li><a href="{{ a.orcid }}" target="_blank" rel="noopener noreferrer" title="ORCID" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>
+          <li><a href="{{ a.googlescholar }}" target="_blank" rel="noopener noreferrer" title="Google Scholar" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.researchgate.net/profile/Chuong-Ta?ev=hdr_xprf" target="_blank" rel="noopener noreferrer" title="ResearchGate" aria-label="ResearchGate"><i class="ai ai-researchgate" aria-hidden="true"></i></a></li>
+        </ul>
+
+        <div class="home-hero__actions">
+          <a class="home-btn" href="{{ base_path }}/Main_page/images/CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
+          <a class="home-btn home-btn--ghost" href="{{ base_path }}/presentation/" target="_blank" rel="noopener noreferrer">My self presentation</a>
+        </div>
+      </div>
+
+      <div class="home-hero__portrait">
+        <img src="{{ base_path }}/Main_page/images/ID_Photo.png" alt="Portrait of Chuong Dang Ta" decoding="async" fetchpriority="high">
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ RESEARCH INTERESTS ============ -->
+  <section id="interests" class="home__container home-interests" aria-labelledby="interests-title">
+    <h2 id="interests-title" class="home-interests__title">Research interests</h2>
+    <ul class="home-pills">
+      <li>Offshore Wind &amp; Wave Energy</li>
+      <li>Probabilistic Energy Forecasting</li>
+      <li>Machine Learning for Energy Systems</li>
+      <li>Power-to-X &amp; Hydrogen</li>
+      <li>Battery Storage Optimisation</li>
+      <li>Electricity Markets</li>
+    </ul>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="home__section">
+    <div class="home__container home-row">
+      <div class="home-row__gutter"><h2 class="home-h2">About</h2></div>
+      <div class="home-row__body home-about">
+        <p class="home-standfirst">Hi and welcome!</p>
+        <p>My name is Chuong Dang Ta. <em>Chương</em> is my Vietnamese name, and yes, it is tough for foreigners to pronounce (no hard feelings toward my parents for that 😅).</p>
+        <p>I am a Master's student in Decentralised Smart Energy Systems (<a href="https://densys.univ-lorraine.fr/" target="_blank" rel="noopener noreferrer">DENSYS</a>, Erasmus Mundus Joint Master Degree) at Université de Lorraine, Nancy and Politecnico di Torino, graduating in September 2026. I am currently a Junior Data Scientist at <a href="https://www.rebase.energy/" target="_blank" rel="noopener noreferrer">rebase.energy</a> in Stockholm, where I build probabilistic and autoregressive forecasting models for wave energy converters, and I carried out my Master's thesis there on forecasting wind turbine icing power losses.</p>
+
+        <details class="home-more">
+          <summary class="home-more__toggle">
+            <span class="home-more__closed">view more</span>
+            <span class="home-more__open">view less</span>
+          </summary>
+          <div class="home-more__body">
+            <p>Professionally, I am driven by challenges in offshore wind, wave energy and Power-to-X, a passion amplified by my time as Junior Researcher at the <a href="https://www.vpi.pvn.vn/" target="_blank" rel="noopener noreferrer">Vietnam Petroleum Institute (VPI)</a>, where I contributed to Vietnam's national hydrogen roadmap. My goal is to return and help advance this transformation.</p>
+            <p>I enjoy learning from textbooks on the topics that interest me, because it is one of the best ways to build concrete foundations. Alongside my studies I work with Python (PyTorch, Scikit-learn, Pyomo, PyWake), LightGBM, reinforcement learning and local LLM agents, applied to forecasting, battery dispatch and wind farm simulation.</p>
+            <p>You can read more in my <a href="{{ base_path }}/full-profile/">full profile</a>, browse my <a href="{{ base_path }}/EnergyForecasting/">energy forecasting projects</a>, or see my <a href="{{ base_path }}/publications/">publications</a>.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAREER ============ -->
+  <section id="career" class="home-career">
+    <div class="home__container home-row">
+      <div class="home-row__gutter"><h2 class="home-h2">Career</h2></div>
+
+      <div class="home-row__body home-career__cols">
+
+        <div class="home-career__col" aria-labelledby="academia-title">
+          <h3 id="academia-title" class="home-career__coltitle">Academia</h3>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">2024 – 2026</div>
+              <div class="home-job__role">MSc, Decentralised Smart Energy Systems</div>
+              <div class="home-job__org"><a href="https://www.univ-lorraine.fr/en/univ-lorraine/" target="_blank" rel="noopener noreferrer">Université de Lorraine</a> &amp; <a href="https://www.polito.it/" target="_blank" rel="noopener noreferrer">Politecnico di Torino</a></div>
+            </div>
+            <p class="home-job__text">Erasmus Mundus Joint Master Degree (DENSYS). Wind and ocean energy, forecasting in microgrids, smart electricity systems and polygeneration. Thesis on icing power-loss forecasting for cold-climate wind farms.</p>
+          </article>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">2018 – 2023</div>
+              <div class="home-job__role">BSc, Thermal Engineering</div>
+              <div class="home-job__org"><a href="https://hust.edu.vn/en/" target="_blank" rel="noopener noreferrer">Hanoi University of Science and Technology</a></div>
+            </div>
+            <p class="home-job__text">Graduated Rank 1/218 (CGPA 3.54/4.00). Merit Scholarship and JNED Award (Japan, 2023) for nuclear research.</p>
+          </article>
+        </div>
+
+        <div class="home-career__col" aria-labelledby="work-title">
+          <h3 id="work-title" class="home-career__coltitle">Work experience</h3>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">Jul 2026 – present</div>
+              <div class="home-job__role">Junior Data Scientist</div>
+              <div class="home-job__org"><a href="https://www.rebase.energy/" target="_blank" rel="noopener noreferrer">rebase.energy</a>, Stockholm</div>
+            </div>
+            <p class="home-job__text">Autoregressive power forecasting for wave energy converters with a Multi-Ridge Regression stack, and wave energy flux forecasting from ERA5 data, benchmarking tree-based models against probabilistic methods.</p>
+          </article>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">Feb – Jul 2026</div>
+              <div class="home-job__role">Master Thesis Student</div>
+              <div class="home-job__org"><a href="https://www.rebase.energy/" target="_blank" rel="noopener noreferrer">rebase.energy</a>, Stockholm</div>
+            </div>
+            <p class="home-job__text">Forecast wind turbine icing power losses with an extended IEA Wind Task 19 framework and a two-stage LightGBM classifier-regressor at 1–36 hour lead times.</p>
+          </article>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">Feb – Aug 2024</div>
+              <div class="home-job__role">Junior Researcher</div>
+              <div class="home-job__org"><a href="https://www.vpi.pvn.vn/" target="_blank" rel="noopener noreferrer">Vietnam Petroleum Institute</a>, Hanoi</div>
+            </div>
+            <p class="home-job__text">Feasibility studies for green hydrogen in thermal power plants, supporting Vietnam's national hydrogen roadmap with techno-economic modelling and policy analysis.</p>
+          </article>
+
+          <article class="home-job">
+            <div class="home-job__head">
+              <div class="home-job__period">May – Sep 2023</div>
+              <div class="home-job__role">Research Intern</div>
+              <div class="home-job__org">VIETSE, Hanoi</div>
+            </div>
+            <p class="home-job__text">Modelled solar, wind and battery hybrid systems in HOMER Pro and Python, analysing performance and policy impacts in Vietnam and Thailand.</p>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  var clock = document.getElementById('home-clock');
+  if (clock) {
+    var tick = function () {
+      try {
+        var d = new Date();
+        var t = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Stockholm', hour: '2-digit', minute: '2-digit', hour12: false }).format(d);
+        var z = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Stockholm', timeZoneName: 'shortOffset' }).formatToParts(d).filter(function (p) { return p.type === 'timeZoneName'; })[0];
+        clock.textContent = t + ' ' + (z ? z.value : 'CET');
+      } catch (e) { clock.textContent = ''; }
+    };
+    tick(); setInterval(tick, 20000);
+  }
+  var btn = document.getElementById('home-copy');
+  if (btn) {
+    btn.addEventListener('click', function () {
+      var text = document.getElementById('home-email').textContent.trim();
+      var done = function () {
+        btn.classList.add('is-copied');
+        setTimeout(function () { btn.classList.remove('is-copied'); }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+})();
+</script>
