@@ -83,14 +83,13 @@ html[data-theme="dark"] .home {
 .home-hero__uni-logo { display: block; height: 22px; width: auto; }
 
 .home .home-hero__name {
-  font-family: var(--h-display);
-  font-weight: 400;
-  font-size: clamp(3rem, 8vw, 6.2rem);
-  letter-spacing: -0.015em;
-  word-spacing: -0.04em;
-  line-height: 1;
-  margin-bottom: 26px;
-  font-variation-settings: normal;
+  font-family: var(--h-sans);
+  font-weight: 600;
+  font-size: clamp(2.8rem, 7.2vw, 5.4rem);
+  letter-spacing: -0.025em;
+  word-spacing: normal;
+  line-height: 1.02;
+  margin-bottom: 24px;
 }
 
 .home .home-hero__role {
@@ -158,7 +157,7 @@ html[data-theme="dark"] .home {
 .home-hero__meta i { margin-right: 6px; font-size: 0.9em; }
 
 /* Social / profile links with logos */
-.home-links { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 44px; }
+.home .home-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 36px; }
 .home .home-links a {
   display: inline-flex;
   align-items: center;
