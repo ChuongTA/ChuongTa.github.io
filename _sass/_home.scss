@@ -415,3 +415,43 @@ html .masthead .masthead__inner-wrap .main-nav .visible-links #theme-toggle a:ho
 
 .home .home-hero__uni { display: inline-flex; align-items: center; color: var(--h-accent); }
 .home .home-hero__uni:hover { opacity: 0.8; }
+
+
+/* ---------- Full-width campus photo band (between About and Career) ---------- */
+.home-band {
+  position: relative;
+  max-width: 1900px;
+  height: 170px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--h-panel);
+}
+.home-band img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 48%;
+  filter: saturate(0.92) contrast(1.03);
+}
+.home-band__scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(243, 239, 232, 0.22) 0%,
+    rgba(243, 239, 232, 0) 26%,
+    rgba(23, 21, 18, 0.18) 100%
+  );
+}
+html[data-theme="dark"] .home-band__scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(23, 21, 18, 0.35) 0%,
+    rgba(23, 21, 18, 0) 28%,
+    rgba(31, 29, 25, 0.35) 100%
+  );
+}
+@media (min-width: 640px) { .home-band { height: 230px; } }
+@media (min-width: 900px) { .home-band { height: 290px; } }
