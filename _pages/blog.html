@@ -1,0 +1,50 @@
+---
+layout: default
+permalink: /blog/
+title: "Blog"
+---
+
+{% include base_path %}
+
+<main class="blog-page">
+  <div class="blog-page__container">
+    <header class="blog-page__header">
+      <h1 class="blog-page__title">Blog</h1>
+      <p class="blog-page__subtitle">Notes on AI in energy systems, offshore wind, research life, and things I'm learning.</p>
+    </header>
+
+    {% if site.posts.size > 0 %}
+      <ul class="blog-feed">
+        {% for post in site.posts %}
+          <li class="blog-card">
+            <a class="blog-card__thumb" href="{{ base_path }}{{ post.url }}">
+              {% if post.header.teaser %}
+                <img src="{% if post.header.teaser contains '://' %}{{ post.header.teaser }}{% else %}{{ base_path }}/{{ post.header.teaser }}{% endif %}" alt="{{ post.title | escape }}" loading="lazy" decoding="async">
+              {% elsif post.image %}
+                <img src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ base_path }}/{{ post.image }}{% endif %}" alt="{{ post.title | escape }}" loading="lazy" decoding="async">
+              {% else %}
+                <img src="{{ base_path }}/images/mdu-campus.png" alt="{{ post.title | escape }}" loading="lazy" decoding="async">
+              {% endif %}
+            </a>
+
+            <div class="blog-card__body">
+              <h2 class="blog-card__title">
+                <a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a>
+              </h2>
+              <div class="blog-card__meta">
+                <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+                <span class="blog-card__dot" aria-hidden="true">•</span>
+                <span>{{ post.author | default: site.author.name }}</span>
+              </div>
+              <p class="blog-card__excerpt">
+                {{ post.excerpt | strip_html | truncatewords: 42 }}
+              </p>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="blog-page__empty">No posts yet. Add Markdown files in <code>_posts/</code> to publish here.</p>
+    {% endif %}
+  </div>
+</main>
