@@ -101,6 +101,12 @@ html[data-theme="dark"] .home {
   color: var(--h-soft);
   margin: -6px 0 22px;
 }
+.home .home-hero__role a {
+  color: var(--h-accent);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+.home .home-hero__role a:hover { border-bottom-color: var(--h-accent); opacity: 0.85; }
 
 .home-hero__mail { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
 .home .home-hero__mail a {
@@ -399,6 +405,7 @@ html .masthead .masthead__inner-wrap .main-nav .visible-links #theme-toggle a:ho
 .home .home-about a[target="_blank"]::after,
 .home .home-more__body a[target="_blank"]::after,
 .home .home-job__org a[target="_blank"]::after,
+.home .home-hero__role a[target="_blank"]::after,
 .home .home-hero__uni::after {
   content: "\2197";
   display: inline-block;
@@ -411,6 +418,7 @@ html .masthead .masthead__inner-wrap .main-nav .visible-links #theme-toggle a:ho
 .home .home-about a[target="_blank"]:hover::after,
 .home .home-more__body a[target="_blank"]:hover::after,
 .home .home-job__org a[target="_blank"]:hover::after,
+.home .home-hero__role a[target="_blank"]:hover::after,
 .home .home-hero__uni:hover::after { transform: translate(2px, -2px); }
 
 .home .home-hero__uni { display: inline-flex; align-items: center; color: var(--h-accent); }
